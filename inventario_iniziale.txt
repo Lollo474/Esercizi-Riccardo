@@ -1,0 +1,14 @@
+totale 48
+drwxrwxr-x  5 riccardo riccardo 4096 nov 28 17:24 .
+drwxr-x--- 22 riccardo riccardo 4096 nov 28 17:04 ..
+-rw-rw-r--  1 riccardo riccardo  178 nov 28 12:27 appunti_grezzi.txt
+drwxrwxr-x  3 riccardo riccardo 4096 nov 28 12:38 archivio
+-rw-rw-r--  1 riccardo riccardo  215 nov 28 12:28 bozza_relazione.txt
+-rw-rw-r--  1 riccardo riccardo   14 nov 28 12:28 chiave_invertita.txt
+-rw-rw-r--  1 riccardo riccardo   62 nov 28 12:31 config_v1.txt
+-rw-rw-r--  1 riccardo riccardo   66 nov 28 12:32 config_v2.txt
+drwxrwxr-x  8 riccardo riccardo 4096 nov 28 17:04 .git
+-rw-rw-r--  1 riccardo riccardo    0 nov 28 17:24 inventario_iniziale.txt
+-rw-rw-r--  1 riccardo riccardo   67 nov 27 19:41 README.md
+drwxrwxr-x  2 riccardo riccardo 4096 nov 28 17:02 scripts
+-rw-rw-r--  1 riccardo riccardo   69 nov 28 12:26 .segreto_nascosto
