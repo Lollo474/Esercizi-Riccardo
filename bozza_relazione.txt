@@ -1,0 +1,4 @@
+Titolo: Relazione di Laboratorio- BOZZA 
+Stato documento: BOZZA preliminare (questa BOZZA va revisionata). 
+Sezione 1: I risultati della BOZZA confermano il funzionamento della rete. 
+Conclusione: Fine della BOZZA.

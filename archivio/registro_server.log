@@ -1,0 +1,8 @@
+2026-11-20 08:10:01 INFO Avvio servizi completato 
+2026-11-20 08:14:22 WARNING Memoria superiore al 75% 
+2026-11-20 08:15:09 CRITICO Errore autenticazione modulo DB 
+2026-11-20 08:20:45 INFO Connessione utente riccardo riuscita 
+2026-11-20 08:31:12 CRITICO Timeout risposta nodo secondario 
+2026-11-20 08:40:00 INFO Backup automatico completato 
+2026-11-20 08:55:18 WARNING Latenza elevata su eth0 
+2026-11-20 09:02:33 CRITICO Disco /var quasi pieno
