@@ -1,0 +1,4 @@
+Promemoria laboratorio:
+-Verificare i permessi dei file prima della consegna.
+-Controllare sempre lo stato del repository prima del commit.
+-Non salvare file temporanei inutili.
