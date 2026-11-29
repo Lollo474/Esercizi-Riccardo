@@ -1,1 +1,34 @@
 FLAG{SMISTAMENTO_CANALI_PERFETTO}
+totale 68
+drwxrwxr-x  5 riccardo riccardo 4096 nov 29 11:37 .
+drwxr-x--- 22 riccardo riccardo 4096 nov 29 11:38 ..
+-rw-rw-r--  1 riccardo riccardo  178 nov 28 12:27 appunti_grezzi.txt
+drwxrwxr-x  4 riccardo riccardo 4096 nov 28 17:43 archivio
+-rw-rw-r--  1 riccardo riccardo  215 nov 28 12:28 bozza_relazione.txt
+-rw-rw-r--  1 riccardo riccardo   14 nov 28 12:28 chiave_invertita.txt
+-rw-rw-r--  1 riccardo riccardo   62 nov 28 12:31 config_v1.txt
+-rw-rw-r--  1 riccardo riccardo   66 nov 28 12:32 config_v2.txt
+-rw-rw-r--  1 riccardo riccardo   34 nov 29 10:50 diff_dinamico.txt
+drwxrwxr-x  8 riccardo riccardo 4096 nov 29 11:38 .git
+-rw-rw-r--  1 riccardo riccardo  827 nov 28 17:24 inventario_iniziale.txt
+-rw-rw-r--  1 riccardo riccardo   34 nov 29 11:37 MISSIONE_COMPLETATA.txt
+-rw-rw-r--  1 riccardo riccardo  105 nov 28 18:39 README.md
+drwxrwxr-x  2 riccardo riccardo 4096 nov 29 11:11 scripts
+-rw-rw-r--  1 riccardo riccardo   69 nov 28 12:26 .segreto_nascosto
+-rw-rw-r--  1 riccardo riccardo   18 nov 29 11:15 specchio.txt
+-rw-rw-r--  1 riccardo riccardo   25 nov 29 10:54 unione_dinamica.txt
+  analisi-archivio
+  bonifica-testo
+  debug-tubi
+  decodifica-chiave
+  flussi-base
+* main
+  pipeline-flussi
+  remotes/origin/analisi-archivio
+  remotes/origin/bonifica-testo
+  remotes/origin/debug-tubi
+  remotes/origin/decodifica-chiave
+  remotes/origin/flussi-base
+  remotes/origin/main
+  remotes/origin/pipeline-avanzate
+  remotes/origin/pipeline-flussi
